@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width", initial-scale="1.0">
+        <title>guess a num</title>
+        <link rel="stylesheet" href="minigame.css">
+    </head>
+    <body>
+        <h3>Game</h3>
+        <p>game rules:
+            The computer chooses a random number from 1-100, and you have to guess this number
+        </p>
+        <div class="row">
+            <input id="guessInput" type="number" min="1" max="100" placeholder="Your version" />
+            <button id="checkBtn" type="button">Check</button>
+            <button id="restartBtn" type="button">Restart</button>
+        </div>
+
+        <p id="hint"></p>
+        <p id="attempts"></p>
+
+        <script src="miniGame.js"></script>
+    </body>
+</html>
